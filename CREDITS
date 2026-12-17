@@ -1,0 +1,19 @@
+2.5D pixel series kit — credits and licences
+
+Fonts
+  Cinzel — Natanael Gama, SIL Open Font License 1.1 (fonts/OFL-Cinzel.txt)
+  Cormorant Garamond — Christian Thalmann, SIL Open Font License 1.1 (fonts/OFL-CormorantGaramond.txt)
+  Fetched from Google Fonts by tools/fonts.sh.
+
+Engine
+  src/px.js, src/kit.js, src/fx.js, src/post_ts.js are adapted from the Lemo-Opuscar library's 2.5D pixel-art demo
+  (techniques: pixel textures, lit billboards, depth of field with tilt-shift). Library: github.com/lemomo-ai/lemo-opuscar.
+  Rendering: three.js (MIT). Characters, sets, camera grammar, overlay, planner and score are written for this kit.
+
+Sound
+  Score, ambience and foley are synthesised in tools/mix.py (Karplus-Strong strings, modal bells, filtered noise)
+  and core/audio/sfx.py of the library. No recorded samples.
+
+Voices (when a story has voice on)
+  Microsoft Edge neural voices via edge-tts (id-ID-GadisNeural, id-ID-ArdiNeural; en-US/en-GB voices for English).
+  Check Microsoft's terms before commercial use.

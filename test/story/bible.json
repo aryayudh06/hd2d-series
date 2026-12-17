@@ -1,0 +1,20 @@
+{
+  "title": "Lampu Terakhir di Stasiun Senjakala",
+  "logline": "Saat semua lampu stasiun kecil padam pukul 01.12, Nara si penjaga lampu muda dan Pak Sule si kondektur tua punya satu lentera dan sembilan menit sebelum kereta terakhir tiba.",
+  "language": "id",
+  "voice": true,
+  "parts": 5,
+  "mood": "mysterious",
+  "palette": { "ambient": "#8fa8e0", "practical": "#ffb050", "fog": "#16223a", "hero": "#c9503f" },
+  "cast": [
+    { "id": "nara", "name": "Nara", "role": "penjaga lampu muda", "voice": "female",
+      "sprite": { "body": "adult", "hair": "#3a2418", "hairStyle": "bun", "skin": "#e0a882", "outfit": "cloak", "outfitColor": "#9a2e34", "accent": "#e0b640", "hat": "scarf", "prop": "lantern" } },
+    { "id": "sule", "name": "Pak Sule", "role": "kondektur tua", "voice": "elder_male",
+      "sprite": { "body": "elder", "hair": "#c8c6cc", "hairStyle": "bald", "skin": "#c88a6a", "outfit": "uniform", "outfitColor": "#2c3754", "accent": "#1e1e2c", "hat": "cap", "prop": "cane", "beard": true } }
+  ],
+  "sets": [
+    { "id": "peron", "name": "Senjakala", "preset": "station", "time": "night", "weather": "fog" }
+  ],
+  "arc": ["Lampu padam, cahaya di menara", "Menara sinyal yang terkunci", "Penjaga yang hilang", "Kereta tanpa masinis", "Lampu terakhir"],
+  "ending": "Nara menyalakan menara dengan lenteranya; kereta berhenti tepat waktu."
+}

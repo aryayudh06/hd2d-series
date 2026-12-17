@@ -1,9 +1,6 @@
 out/
 stills/
-voices/
-.cache/
-episode.json
+work/
+fonts/*.woff2
 node_modules/
 *.wav
-*.mp4
-!test/*.mp4

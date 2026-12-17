@@ -1,0 +1,30 @@
+{
+  "n": 1,
+  "title": "Pukul 01.12",
+  "hook": "Pukul 01.12, semua lampu di stasiun ini padam.",
+  "recap": "",
+  "summary": "Lampu peron padam. Nara dan Pak Sule hanya punya satu lentera, lalu melihat cahaya bergerak di menara sinyal yang terkunci.",
+  "cliffhanger": "Menara itu sudah terkunci dua puluh tahun. Siapa yang ada di dalam?",
+  "lights_start": { "lamps": "on", "window": "on", "landmark": "off", "lantern": "on" },
+  "beats": [
+    { "set": "peron", "shot": "establish", "focus": ["nara"],
+      "cast": [ { "who": "nara", "mark": "left", "pose": "idle" }, { "who": "sule", "mark": "back", "pose": "idle" } ],
+      "lines": [ { "speaker": "narrator", "text": "Stasiun Senjakala. Kereta terakhir lewat pukul satu lewat dua puluh satu." } ] },
+    { "set": "peron", "shot": "two_shot", "focus": ["nara", "sule"],
+      "walk": { "who": "sule", "to": "right" },
+      "lines": [ { "speaker": "Pak Sule", "text": "Nara, lampu peron sudah kau periksa?" },
+                 { "speaker": "Nara", "text": "Sudah, Pak. Semuanya menyala terang." } ] },
+    { "set": "peron", "shot": "close", "focus": ["nara"], "sfx": ["wind"],
+      "light": { "target": "lamps", "to": "off", "at": "start" },
+      "cast": [ { "who": "nara", "pose": "surprised" }, { "who": "sule" } ],
+      "lines": [ { "speaker": "Nara", "text": "Eh? Kenapa jadi gelap?" } ] },
+    { "set": "peron", "shot": "two_shot", "focus": ["sule", "nara"],
+      "cast": [ { "who": "nara", "pose": "holdup" }, { "who": "sule", "pose": "idle" } ],
+      "lines": [ { "speaker": "Pak Sule", "text": "Tinggal lenteramu. Jaga baik-baik." },
+                 { "speaker": "Pak Sule", "text": "Sembilan menit lagi kereta datang." } ] },
+    { "set": "peron", "shot": "reveal", "focus": ["nara"],
+      "cast": [ { "who": "nara", "pose": "point" }, { "who": "sule", "pose": "lookup" } ],
+      "light": { "target": "landmark", "to": "on" },
+      "lines": [ { "speaker": "Nara", "text": "Pak... ada cahaya di menara sinyal." } ] }
+  ]
+}
