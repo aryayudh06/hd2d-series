@@ -1,0 +1,9 @@
+out/
+stills/
+voices/
+.cache/
+episode.json
+node_modules/
+*.wav
+*.mp4
+!test/*.mp4
