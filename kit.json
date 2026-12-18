@@ -1,0 +1,29 @@
+{
+  "style": "hd-2d",
+  "name": "2.5D Pixel series kit",
+  "version": 1,
+  "writer": "WRITER.md",
+  "format": "kit",
+  "fields": ["sprite", "preset", "lights_start", "walk", "light", "lightning"],
+  "ready": true,
+  "vocab": {
+    "language": ["id", "en"],
+    "mood": ["cozy", "mysterious", "adventurous", "bittersweet", "comedic"],
+    "voice": ["female", "male", "child", "elder_male", "elder_female"],
+    "body": ["adult", "child", "elder", "cat"],
+    "hairStyle": ["short", "long", "bun", "bald", "spiky"],
+    "outfit": ["coat", "dress", "cloak", "uniform", "apron", "tunic"],
+    "hat": ["none", "cap", "hood", "wide", "scarf"],
+    "prop": ["none", "lantern", "cane", "suitcase", "book", "staff"],
+    "preset": ["station", "street", "forest", "interior", "shore"],
+    "time": ["night", "dusk", "dawn", "day"],
+    "weather": ["clear", "fog", "rain", "snow"],
+    "shot": ["establish", "two_shot", "close", "track", "reveal", "orbit", "overhead"],
+    "mark": ["left", "center", "right", "front", "front-left", "front-right", "far-left", "far-right", "back", "door", "bench"],
+    "pose": ["idle", "point", "surprised", "sad", "kneel", "holdup", "think", "lookup", "sit"],
+    "lightTarget": ["lamps", "window", "landmark", "lantern", "all"],
+    "lightTo": ["on", "off", "flicker"],
+    "lightsStart": ["lamps", "window", "landmark", "lantern"],
+    "sfx": ["door", "bell", "thunder", "steps", "train", "wind", "chime", "crash", "heartbeat", "whoosh", "creak", "splash"]
+  }
+}
